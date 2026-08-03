@@ -9,7 +9,6 @@
 |  |  | Resolving Packets from Counters: Enabling Multi-scale Network Traffic Super Resolution via Composable Large Traffic Model | NSDI | A | 2025 |  | Traffic Super Resolution，Large Traffic Model，Packet Trace |  |
 |  |  | NetDiffusion: Network Data Augmentation Through Protocol-Constrained Traffic Generation | arXiv | 无 | 23 | [arXiv](http://arxiv.org/abs/2310.08543) | Diffusion，Protocol-Constrained，Data Augmentation |  |
 |  |  | Knowledge Enhanced GAN for IoT Traffic Generation | WWW | A | 22 | [ACM DL](https://dl.acm.org/doi/10.1145/3485447.3511976) | Knowledge Graph，GAN，IoT Traffic |  |
-
 |     |         | Diffusion-TS: Interpretable diffusion for general time series generation                 | ICLR    | A     | 2024 | [arxiv](https://arxiv.org/abs/2403.01742)                                                    |                       |      |     |
 |     |         | DiffTraj: Generating GPS trajectory with diffusion probabilistic model                   | NeurIPS | A     | 2023 | [arxiv](https://arxiv.org/abs/2304.11582)                                                    |                       |      |     |
 |     |         | TimeVAE: A variational auto-encoder for multivariate time series generation              | ICLR    | A     | 2022 | [arxiv](https://arxiv.org/abs/2111.08095)                                                    |                       |      |     |
